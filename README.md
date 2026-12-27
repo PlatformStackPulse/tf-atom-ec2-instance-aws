@@ -25,7 +25,7 @@ Terraform atom that provisions a single AWS EC2 instance with secure-by-default 
 
 ```hcl
 module "ec2_instance" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-ec2-instance-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-ec2-instance-aws.git?ref=v1.1.0"
 
   # tf-label identity
   namespace = "eg"
